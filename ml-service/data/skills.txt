@@ -1,0 +1,294 @@
+Python
+Java
+JavaScript
+TypeScript
+React
+Angular
+Vue
+Node.js
+Express
+Django
+Flask
+FastAPI
+HTML
+CSS
+Bootstrap
+Tailwind
+PHP
+C
+C++
+C#
+Go
+Rust
+Ruby
+Swift
+Kotlin
+SQL
+MySQL
+PostgreSQL
+MongoDB
+Oracle
+Redis
+Elasticsearch
+NoSQL
+SQLite
+Microsoft SQL Server
+Git
+GitHub
+GitLab
+Docker
+Kubernetes
+Terraform
+Ansible
+Jenkins
+GitHub Actions
+AWS
+Azure
+Google Cloud
+Linux
+Windows
+Bash
+Shell
+PowerShell
+REST API
+GraphQL
+Microservices
+OAuth
+JWT
+Cybersecurity
+Network Security
+Penetration Testing
+Information Security
+Machine Learning
+Deep Learning
+Artificial Intelligence
+NLP
+Computer Vision
+Pandas
+NumPy
+Scikit-learn
+TensorFlow
+PyTorch
+Keras
+XGBoost
+LightGBM
+CatBoost
+Matplotlib
+Seaborn
+Power BI
+Tableau
+Excel
+Data Analysis
+Data Engineering
+Data Visualization
+Data Mining
+Statistics
+Probability
+Apache Spark
+Hadoop
+HBase
+Kafka
+Airflow
+ETL
+SAS
+SPSS
+R
+Big Data
+Business Intelligence
+Accounting
+Audit
+GAAP
+IFRS
+Tax
+Payroll
+QuickBooks
+SAP
+Tally
+Financial Analysis
+Budgeting
+Forecasting
+Risk Management
+Investment
+Banking
+Insurance
+Accounts Receivable
+Accounts Payable
+Invoicing
+Reconciliation
+Cost Accounting
+Bookkeeping
+Finance
+Negotiation
+Sales
+CRM
+Customer Service
+Communication
+Leadership
+Teamwork
+Problem Solving
+Time Management
+Project Management
+Agile
+Scrum
+Kanban
+JIRA
+Confluence
+Stakeholder Management
+Requirements Gathering
+Business Analysis
+Strategy
+Consulting
+Presentation
+Public Speaking
+Marketing
+Digital Marketing
+SEO
+SEM
+Google Analytics
+Social Media
+Content Marketing
+Email Marketing
+Copywriting
+Brand Management
+Market Research
+Advertising
+Merchandising
+Public Relations
+Media
+Recruitment
+Human Resources
+HR
+Employee Relations
+Onboarding
+Training
+Performance Management
+Talent Acquisition
+Compensation
+Benefits
+Labor Relations
+Curriculum
+Teaching
+Lesson Planning
+Classroom Management
+Education
+Special Education
+Tutoring
+Research
+Technical Writing
+Documentation
+Healthcare
+Patient Care
+Medical Records
+Medical Terminology
+Nursing
+Pharmacy
+Clinical Research
+HIPAA
+EHR
+Physical Therapy
+Emergency Response
+Fitness
+Nutrition
+Yoga
+Personal Training
+Sport Science
+Construction
+AutoCAD
+Revit
+Civil Engineering
+Mechanical Engineering
+Electrical Engineering
+SolidWorks
+MATLAB
+Manufacturing
+Lean
+Six Sigma
+Quality Assurance
+Quality Control
+CAD
+Safety
+Project Scheduling
+Architecture
+Engineering
+Aviation
+Flight Operations
+Aircraft Maintenance
+Pilot
+Logistics
+Supply Chain
+Inventory
+Procurement
+Warehousing
+Transportation
+Operations
+Agriculture
+Crop Management
+Soil Testing
+Farming
+Irrigation
+Horticulture
+Sustainability
+Fashion Design
+Textiles
+Adobe Photoshop
+Adobe Illustrator
+Adobe XD
+Figma
+UI
+UX
+Prototyping
+Wireframing
+Graphic Design
+Illustration
+Typography
+Video Editing
+Photography
+After Effects
+Premiere Pro
+Blender
+3D Modeling
+Animation
+Cooking
+Menu Planning
+Food Safety
+Catering
+Baking
+Hospitality
+Event Management
+Legal Research
+Case Management
+Contract Law
+Compliance
+Litigation
+Paralegal
+Medical Billing
+Accounting
+Case Management
+Customer Experience
+Call Center
+BPO
+Data Entry
+CRM
+MS Office
+Microsoft Word
+Microsoft PowerPoint
+SharePoint
+Salesforce
+SAP HANA
+Oracle ERP
+Active Directory
+ITIL
+System Administration
+DevOps
+Selenium
+JUnit
+Cypress
+Postman
+API Testing
+Unit Testing
+Integration Testing
+Software Testing
+Debugging
+Version Control
+Continuous Integration
+Continuous Delivery
